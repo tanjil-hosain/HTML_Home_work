@@ -1,0 +1,16 @@
+.a_li{
+    list-style-type: disc;
+    color: brown;
+}
+.b_li{
+    list-style-type:circle;
+    color: green;
+}
+.c_li{
+    list-style-type: square;
+    color: blue;
+}
+.d_li{
+    list-style-type: none;
+    color: red;
+}
