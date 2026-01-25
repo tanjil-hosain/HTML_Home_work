@@ -1,0 +1,11 @@
+.fflex{
+    display: flex;
+    align-items: center;
+}
+label{
+    width: 130px;
+}
+input{
+    background-color: rgb(188, 180, 180);
+    
+}
